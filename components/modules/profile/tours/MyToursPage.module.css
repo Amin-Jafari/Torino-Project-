@@ -1,0 +1,333 @@
+/* ========================= */
+/* Mobile First */
+/* ========================= */
+
+.container {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 0;
+  overflow: hidden;
+}
+
+.header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  font-family: var(--font-primary);
+}
+
+.filterBar {
+  display: flex;
+  gap: 8px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: 6px 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  background: #fff;
+  color: #666;
+  font-size: 13px;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filterBtn.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.toursList {
+  display: flex;
+  flex-direction: column;
+  direction: ltr;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+/* ===== کارت تور ===== */
+.tourCard {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.tourCard:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+  .cardHeader {
+    padding: 20px 24px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+  }
+
+.statusBadge {
+  width: fit-content;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: var(--font-primary);
+}
+
+.statusCompleted {
+  background: #28A7454D;
+  color: var(--color-primary);
+}
+
+.statusOngoing {
+  background: #D1B9004D;
+  color: #D1B900;
+}
+
+.tourTitle {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 8px;
+}
+
+.tourTitle h4 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+}
+
+.vehicleInfo {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 6px;
+  color: #888;
+  font-family: var(--font-primary);
+  font-size: 14px;
+}
+
+.vehicleIcon {
+  display: flex;
+  align-items: center;
+}
+
+.vehicleIcon svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-primary);
+}
+
+.cardBody {
+  padding: 0 16px 16px;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 8px;
+}
+
+.routeInfo {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+}
+
+.routeInfo strong {
+  font-weight: 600;
+}
+
+.infoRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dateInfo {
+  color: #666;
+  font-size: 14px;
+  font-family: var(--font-primary);
+}
+
+.dateInfo strong {
+  color: #888;
+  font-weight: 500;
+}
+
+.priceRow {
+  border-top: 1px solid #f0f0f0;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+}
+
+.tourNumber,
+.priceValue {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tourNumber span,
+.priceLabel {
+  color: #888;
+  font-size: 13px;
+  font-family: var(--font-primary);
+}
+
+.tourNumber strong {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+  margin-right: 6px;
+}
+
+.priceValue strong {
+  color: var(--color-text);
+  direction: rtl;
+  font-size: 17px;
+  font-weight: 500;
+  font-family: var(--font-primary);
+  margin-right: 6px;
+
+}
+
+/* ===== وضعیت خالی ===== */
+.empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #888;
+  font-family: var(--font-primary);
+  font-size: 16px;
+}
+
+/* ========================= */
+/* دسکتاپ (≥ 768px) */
+/* ========================= */
+
+@media (min-width: 768px) {
+  .header {
+    padding: 20px 32px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .filterBar {
+    padding: 14px 32px;
+  }
+
+  .filterBtn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .toursList {
+    padding: 20px 32px;
+    gap: 20px;
+  }
+
+  .tourCard {
+    border-radius: 16px;
+  }
+
+  /* .cardHeader {
+    padding: 20px 24px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+  } */
+
+  .statusBadge {
+    justify-self: start;
+    font-size: 13px;
+  }
+
+  .vehicleInfo {
+    justify-self: center;
+    font-size: 15px;
+    gap: 8px;
+  }
+
+  .tourTitle {
+    justify-self: end;
+  }
+
+  .tourTitle h4 {
+    font-size: 20px;
+  }
+
+  .cardBody {
+    padding: 0 24px 20px;
+    gap: 12px;
+  }
+
+  .routeInfo {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 16px;
+  }
+
+  .infoRow {
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    gap: 40px;
+  }
+
+  .dateInfo {
+    font-size: 15px;
+  }
+
+  .priceRow {
+    padding: 16px 24px;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    gap: 40px;
+  }
+
+  .tourNumber,
+  .priceValue {
+    gap: 8px;
+  }
+
+  .priceValue {
+    padding-right: 40px;
+    border-right: 1px solid #f0f0f0;
+  }
+
+  .priceValue strong {
+    font-size: 20px;
+  }
+
+  .tourNumber strong {
+    font-size: 15px;
+  }
+}

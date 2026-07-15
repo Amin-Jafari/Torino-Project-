@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/layout/*": ["components/layout/*"],
+      "@/modules/*": ["components/modules/*"],
+      "@/templates/*": ["components/templates/*"],
+      "@/utils/*": ["utils/*"],
+      "@/icons/*": ["public/icons/*"],
+      "@/images/*": ["public/images/*"],
+      "@/styles/*": ["styles/*"],
+      "@/hooks/*": ["/hooks/*"],
+      "@/services/*": ["/services/*"],
+      "@/constants/*" : ["/constants/*"],
+      "@/components/*" : ["/components/*"],
+    }
+  }
+}

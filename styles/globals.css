@@ -1,0 +1,91 @@
+@font-face {
+  font-family: "YekanBakh";
+  src: url("/fonts/YekanBakh-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  src: url("/fonts/YekanBakh-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir FD-WOL";
+  src: url("/fonts/Vazir-FD-WOL.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir FD-WOL";
+  src: url("/fonts/Vazir-Bold-FD-WOL.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir FD-WOL";
+  src: url("/fonts/Vazir-Medium-FD-WOL.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IranianSans";
+  src: url("/fonts/IranianSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --color-primary: #28a745;
+  --color-secondary: #10411b;
+  --color-complementary: #009eca;
+  --color-text: #282828;
+  --color-error: #d40000;
+  --color-border: rgba(0, 0, 0, 0.15);
+
+  --font-primary: "YekanBakh", sans-serif;
+  --font-secondary: "Vazir FD-WOL", sans-serif;
+
+  --shadow-sm: 0px 1px 4px rgba(0, 0, 0, 0.16);
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: var(--font-primary);
+  width: 100%;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 64px;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-top: 74px;
+  }
+}

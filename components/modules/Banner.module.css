@@ -1,0 +1,146 @@
+.container {
+  width: 327px;
+  height: auto;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e4e4e4;
+  border-radius: 16px;
+  background: #fff;
+  overflow: visible;
+}
+
+.rightSection {
+  width: 100%;
+  height: 103px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 16px 20px 16px 180px;
+  position: relative;
+  background: var(--color-primary);
+  border-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  overflow: visible;
+}
+
+.content {
+  z-index: 3;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 6px;
+  letter-spacing: 3px;
+}
+
+.title span {
+  color: var(--color-secondary);
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #fff;
+}
+
+.bannerImage {
+  position: absolute;
+  left: 2px;
+  bottom: 0;
+  width: 183px;
+  height: auto;
+  z-index: 1;
+}
+
+.leftSection {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+.phoneWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.link {
+  width: 130px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-secondary);
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+@media (min-width: 769px) {
+
+  .container {
+    width: 100%;
+    max-width: 1220px;
+    height: 228px;
+    flex-direction: row;
+    border-radius: 20px;
+  }
+
+  .rightSection {
+    flex: 1;
+    width: auto;
+    height: 100%;
+    justify-content: flex-start;
+    padding-right: 48px;
+    border-radius: 10px;
+  }
+
+  .content {
+    z-index: 2;
+  }
+
+  .title {
+    font-size: 48px;
+    margin-bottom: 12px;
+    letter-spacing: 10px;
+  }
+
+  .subtitle {
+    font-size: 28px;
+    letter-spacing: 8px;
+  }
+
+  .bannerImage {
+    width: 296px;
+    left: 46px;
+  }
+
+  .leftSection {
+    width: 373px;
+    min-width: 300px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding: 0;
+  }
+
+  .phoneWrapper {
+    font-size: 28px;
+  }
+
+  .link {
+    width: 180px;
+    height: 48px;
+    font-size: 16px;
+  }
+}

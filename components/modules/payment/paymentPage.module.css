@@ -1,0 +1,170 @@
+/* pages/payment/[orderId]/payment.module.css */
+
+/* ============================================ */
+/* ===== موبایل (پیش‌فرض - Mobile First) ===== */
+/* ============================================ */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e5e5;
+  padding: 32px 24px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+/* ===== عنوان موفقیت ===== */
+.success {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-primary);
+  font-family: var(--font-primary);
+  margin: 0 0 24px 0;
+}
+
+/* ===== عنوان شکست ===== */
+.failed {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-error);
+  font-family: var(--font-primary);
+  margin: 0 0 24px 0;
+}
+
+/* ===== آیکون‌ها ===== */
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.successIcon {
+  color: var(--color-primary);
+}
+
+.successIcon svg {
+  width: 60px;
+  height: 60px;
+  stroke: var(--color-primary);
+}
+
+.failedIcon {
+  color: var(--color-error);
+}
+
+.failedIcon svg {
+  width: 60px;
+  height: 60px;
+  stroke: var(--color-error);
+}
+
+/* ===== دکمه بازگشت ===== */
+.backLink {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: var(--font-secondary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.backLink:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(40, 167, 69, 0.25);
+}
+
+.backLink.failedLink {
+  background: var(--color-error);
+}
+
+.backLink.failedLink:hover {
+  opacity: 0.8;
+  box-shadow: 0 4px 16px rgba(220, 38, 38, 0.25);
+}
+
+/* ============================================ */
+/* ===== دسکتاپ (≥ 768px) ===== */
+/* ============================================ */
+
+@media (min-width: 768px) {
+  .container {
+    padding: 40px;
+    min-height: 70vh;
+  }
+
+  .card {
+    padding: 48px 40px;
+    max-width: 520px;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+  }
+
+  .success {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+
+  .failed {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+
+  .successIcon svg,
+  .failedIcon svg {
+    width: 80px;
+    height: 80px;
+  }
+
+  .backLink {
+    padding: 14px 40px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+}
+
+/* ============================================ */
+/* ===== دسکتاپ بزرگ (≥ 1024px) ===== */
+/* ============================================ */
+
+@media (min-width: 1024px) {
+  .card {
+    padding: 56px 48px;
+    max-width: 560px;
+  }
+
+  .success {
+    font-size: 32px;
+  }
+
+  .failed {
+    font-size: 32px;
+  }
+
+  .successIcon svg,
+  .failedIcon svg {
+    width: 81px;
+    height: 96px;
+  }
+
+  .backLink {
+    padding: 16px 48px;
+    font-size: 20px;
+  }
+}

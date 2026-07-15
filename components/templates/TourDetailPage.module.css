@@ -1,0 +1,279 @@
+.container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 32px auto;
+  padding: 0 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.mainSection {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  width: 100%;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 20px 16px;
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+}
+
+.duration {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.features {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.feature,
+.features span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7d7d7d;
+  font-size: 14px;
+}
+
+.feature svg,
+.features span svg {
+  flex-shrink: 0;
+}
+
+.reserve {
+  font-family: var(--font-secondary);
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+}
+.price {
+  display: flex;
+  align-items: center;
+}
+
+.priceAmount {
+  font-size: 24px;
+  font-weight: 500;
+  margin-left: 10px;
+  color: var(--color-complementary);
+}
+
+.currency {
+  font-size: 10px;
+  color: var(--color-text);
+}
+
+.button {
+  width: 100%;
+  height: 50px;
+  margin-left: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s;
+  font-family: var( --font-secondary) ;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button.purchased {
+  background: #9ca3af;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.button.purchased:hover {
+  background: #9ca3af;
+  transform: none;
+  box-shadow: none;
+}
+
+.button.loading {
+  background: var(--color-secondary);
+  opacity: 0.8;
+}
+
+.detailsSection {
+  background: #fff;
+}
+
+.detailsFlex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detailItem {
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.detailItem:nth-child(1),
+.detailItem:nth-child(2),
+.detailItem:nth-child(3) {
+  display: none;
+}
+
+.detailLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.detailLabel svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.detailValue {
+  font-size: 12px;
+  text-align: center;
+  font-weight: 500;
+  color: #000;
+}
+
+@media (min-width: 769px) {
+  .container {
+    margin: 40px auto;
+  }
+
+  .mainSection {
+    flex-direction: row;
+    align-items: stretch;
+    padding: 28px;
+  }
+
+  .imageWrapper {
+    width: 397px;
+    flex-shrink: 0;
+  }
+
+  .image {
+    width: 397px;
+    height: 265px;
+    border-radius: 12px;
+  }
+
+  .info {
+    flex: 1;
+    padding: 0 24px 0 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .title {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+  .duration {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .features {
+    flex-direction: row;
+    gap: 24px;
+    margin-bottom: auto;
+  }
+
+  .features span,
+  .feature {
+    font-size: 20px;
+  }
+  .reserve {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .price {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 28px;
+  }
+
+  .priceAmount {
+    font-size: 28px;
+    margin-left: 13px;
+  }
+  .currency {
+    font-size: 14px;
+  }
+
+  .button {
+    width: 204px;
+    height: 56px;
+    font-size: 24px;
+  }
+
+  .detailsGrid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .detailItem {
+    padding: 24px 16px;
+    align-items: center;
+    border-bottom: none;
+    border-right: 1px solid #ececec;
+  }
+
+  .detailItem:first-child {
+    border-right: none;
+  }
+
+  .detailItem:nth-child(1),
+  .detailItem:nth-child(2),
+  .detailItem:nth-child(3) {
+    display: flex;
+  }
+
+  .detailLabel {
+    font-size: 18px;
+  }
+
+  .detailValue {
+    margin-top: 10px;
+
+    font-size: 16px;
+  }
+}

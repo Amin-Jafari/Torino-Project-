@@ -1,0 +1,101 @@
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 10px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  font-family: var(--font-primary);
+}
+
+.editBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: none;
+  background: none;
+  color: var(--color-complementary);
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--font-primary);
+}
+
+.editBtn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+    align-items: center;
+  gap: 4px;
+  padding: 8px 0;
+}
+
+.field label {
+  font-size: 13px;
+  color: #888;
+  font-family: var(--font-primary);
+}
+
+.fieldValue {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-text);
+  font-family: var(--font-primary);
+}
+
+.editForm {
+  margin-top: 4px;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 24px 32px;
+    margin: 15px 0;
+  }
+
+  .header h3 {
+    font-size: 20px;
+  }
+
+  .body {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field {
+    justify-content: normal;
+    padding: 12px 0;
+  }
+
+  .field label {
+    min-width: 140px;
+    font-size: 14px;
+  }
+
+  .fieldValue {
+    font-size: 16px;
+  }
+}

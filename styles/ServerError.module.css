@@ -1,0 +1,139 @@
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  min-height: calc(100vh - 200px);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.imageWrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.photo {
+  width: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+.text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.text h1 {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.text p {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  height: 56px;
+  margin-top: 8px;
+  background: #d8ffe1;
+  color: var(--color-primary);
+  border-radius: 12px;
+  text-decoration: none;
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(40, 167, 69, 0.25);
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 30px;
+  }
+
+  .imageWrapper {
+    flex: 1;
+    justify-content: flex-start;
+  }
+
+  .photo {
+    width: 400px;
+  }
+
+  .text {
+    flex: 1;
+    align-items: flex-start;
+    text-align: right;
+    gap: 20px;
+  }
+
+  .text h1 {
+    font-size: 32px;
+  }
+
+  .text p {
+    font-size: 18px;
+  }
+
+  .button {
+    width: 300px;
+    height: 65px;
+    font-size: 18px;
+    border-radius: 14px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 60px 40px;
+    gap: 70px;
+  }
+
+  .photo {
+    width: 555px;
+  }
+
+  .text h1 {
+    font-size: 40px;
+  }
+
+  .text p {
+    font-size: 20px;
+  }
+
+  .button {
+    width: 361px;
+    height: 75px;
+    font-size: 20px;
+    border-radius: 16px;
+  }
+}

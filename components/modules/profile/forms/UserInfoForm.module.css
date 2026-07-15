@@ -1,0 +1,157 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  width: 100%;
+  font-size: 13px;
+  color: #888;
+  font-family: var(--font-primary);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.input {
+  height: 44px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-family: var(--font-primary);
+  font-size: 15px;
+  background: #fafafa;
+  transition: 0.2s;
+  width: 100%;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: #fff;
+}
+
+.input:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+  border: none;
+  padding-right: 0;
+}
+
+.inputWrapper {
+  width: 100%;
+}
+
+.errorInput {
+  border-color: var(--color-error) !important;
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: var(--color-error);
+  font-family: var(--font-primary);
+  margin-top: 4px;
+  display: block;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.saveBtn {
+  flex: 1;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-primary);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.saveBtn:hover:not(:disabled) {
+  background: var(--color-secondary);
+}
+
+.saveBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancelBtn {
+  flex: 1;
+  height: 44px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  font-family: var(--font-primary);
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancelBtn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.cancelBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (min-width: 768px) {
+  .field {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .field label {
+    min-width: 140px;
+    font-size: 14px;
+  }
+
+  .input {
+    height: 40px;
+    max-width: 350px;
+  }
+
+  .inputWrapper {
+    max-width: 350px;
+  }
+
+  .actions {
+    margin-top: 10px;
+    justify-content: flex-start;
+  }
+
+  .saveBtn {
+    width: 140px;
+    flex: none;
+    height: 40px;
+  }
+
+  .cancelBtn {
+    width: 120px;
+    flex: none;
+    height: 40px;
+  }
+}
+
